@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+</head>
+<body>
+    <!-- Registration page header -->
+    <header>
+     <table border="1" style="width:50%; text-align:center;margin-left: 24%;">
+        <tr>
+            <td><a href="index.html">Home</a></td>
+            <td><a href="about.html">About</a></td>
+            <td><a href="contact.html">Contact</a></td>
+            <td><a href="gallery.html">Gallery</a></td>
+            <td><a href="media.html">Media</a></td>
+            <td><a href="register.html">Register</a></td>
+            <td><a href="login.html">Login</a></td>
+        </tr>
+     </table>
+     <hr />
+    </header>
+    <!-- Registration content -->
+    <main>
+    <div style="text-align: center;">
+      <h2>Register Page</h2>
+        <hr />
+        <h3>please register to continue</h3>
+        <p>All the fields are required.</p>
+        <hr />
+        <form action="" style="margin-left: 34%;">
+            <fieldset style="width: 350px;">
+                <legend>Register</legend>
+                <label for="fullname">Full Name:</label>
+                <input type="text" id="fullname" name="fullname" placeholder="Full Name" required /><br /><br />
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" placeholder="Email" required /><br /><br />
+                <label for="password">Password:</label>
+                <input type="password" id="password" name="password" placeholder="Password" required /><br /><br />
+                <label for="Gender">Gender:</label>
+                  
+                  <label for="male">Male</label>
+                  <input type="radio" name="gender">
+                  <label for="female">Female</label>
+                  <input type="radio" name="gender"><br/><br/>
+
+                  <label for="Hobbies" name="Hobies">Hobbies:</label>
+                  <label for="painting">Painting</label>
+                  <input type="checkbox" name="hobby" >
+                    <label for="reading">Reading</label>
+                    <input type="checkbox" name="hobby" >
+                    <label for="traveling">Traveling</label>
+                    <input type="checkbox" name="hobby" ><br/><br/>
+                    <label for="country">Country:</label>
+                    <select name="country" id="country">
+                        
+                      <option value="">Pakistan</option>
+                      <option value="india">India</option>
+                      <option value="usa">USA</option>
+                      <option value="uk">UK</option>
+                      <option value="canada">Canada</option>
+                    </select><br/><br/>
+
+                    <label for="dateOfBirth">DOB:</label>
+                    <input type="date" id="dateOfBirth" name="dateOfBirth" required /><br/><br/>
+
+                    <label for="file">Upload File:</label>
+                    <input type="file" id="file" name="file" /><br/><br/>
+                <input type="submit" value="Register" /><br /><br />
+
+                <a href="">Already have an account? Login</a>
+
+            </fieldset>
+
+        </form>
+    </div>
+    <hr />
+    </main>
+    <!-- Registration page footer -->
+    <footer>
+        <p style="text-align: center;">&copy; 2025 All Rights Reserved</p>
+    </footer>
+</body>
+</html>
